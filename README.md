@@ -278,15 +278,6 @@ import { Button } from "@/components/common/Button";
 
 ---
 
-## 🚀 Próximos pasos recomendados
-
-- React Router
-- Tailwind CSS o MUI
-- ESLint + Prettier
-- Testing (Vitest / Testing Library)
-
----
-
 Plantilla base para proyectos React con typescript profesionales.
 
 @Dani0103
